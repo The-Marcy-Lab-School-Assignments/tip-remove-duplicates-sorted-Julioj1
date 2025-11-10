@@ -15,7 +15,15 @@
  */
 
 const removeDuplicates = (nums) => {
-    //write your code here
+    if (nums.length === 0) return 0;
+    let i = 0;
+    for (let q = 1; q < nums.length; q++) {
+        if (nums[q] !== nums[i]) {
+            i++;
+            nums[i] = nums[q];
+        }
+    }
+    return i + 1;
 };
 
 // Example usage (commented out to avoid interference with tests)
